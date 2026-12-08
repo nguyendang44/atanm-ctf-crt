@@ -1,0 +1,12 @@
+﻿
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.env
+.env.*
+flag.txt
+/logs/
+/results/

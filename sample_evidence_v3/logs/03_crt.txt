@@ -1,0 +1,15 @@
+query=1 modulus=97 remainder=23 product=97
+query=2 modulus=89 remainder=30 product=8633
+query=3 modulus=83 remainder=38 product=716539
+query=4 modulus=79 remainder=14 product=56606581
+query=5 modulus=73 remainder=38 product=4132280413
+query=6 modulus=71 remainder=68 product=293391909323
+query=7 modulus=67 remainder=49 product=19657257924641
+bound_n=1000036000099
+crt_product=19657257924641
+original_target=460743288884
+recovered_target=460743288884
+pairwise_coprime_moduli=[97, 89, 83, 79, 73, 71, 67]
+all_congruences_match=True
+test_status=PASS
+

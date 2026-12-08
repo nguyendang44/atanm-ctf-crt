@@ -1,0 +1,10 @@
+challenge=chinese-lazy-theorem-1 (independent local simulation)
+p=1000003
+q=1000033
+n=p*q=1000036000099
+oracle_modulus=1000036000100
+oracle_remainder=396961415969
+reason: target is in [1,n] and n+1 > target, so target % (n+1) == target.
+test_status=PASS
+output=DEMO_ONLY_NOT_AN_OFFICIAL_FLAG
+

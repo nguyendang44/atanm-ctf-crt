@@ -1,0 +1,6 @@
+modulus=1000036000099 response={'status': 'DENIED', 'message': 'Secret-dependent oracle is unavailable'}
+modulus=97 response={'status': 'DENIED', 'message': 'Secret-dependent oracle is unavailable'}
+modulus=89 response={'status': 'DENIED', 'message': 'Secret-dependent oracle is unavailable'}
+modulus=83 response={'status': 'DENIED', 'message': 'Secret-dependent oracle is unavailable'}
+test_status=PASS; no secret-dependent remainders returned
+

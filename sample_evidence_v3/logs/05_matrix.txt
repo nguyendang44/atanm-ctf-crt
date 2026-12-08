@@ -1,0 +1,44 @@
+target=0 queries=1 M=97 candidates=10309649486 unique=False
+target=0 queries=2 M=8633 candidates=115838759 unique=False
+target=0 queries=3 M=716539 candidates=1395648 unique=False
+target=0 queries=4 M=56606581 candidates=17667 unique=False
+target=0 queries=5 M=4132280413 candidates=243 unique=False
+target=0 queries=6 M=293391909323 candidates=4 unique=False
+target=0 queries=7 M=19657257924641 candidates=1 unique=True
+target=5 queries=1 M=97 candidates=10309649486 unique=False
+target=5 queries=2 M=8633 candidates=115838759 unique=False
+target=5 queries=3 M=716539 candidates=1395648 unique=False
+target=5 queries=4 M=56606581 candidates=17667 unique=False
+target=5 queries=5 M=4132280413 candidates=243 unique=False
+target=5 queries=6 M=293391909323 candidates=4 unique=False
+target=5 queries=7 M=19657257924641 candidates=1 unique=True
+target=97 queries=1 M=97 candidates=10309649486 unique=False
+target=97 queries=2 M=8633 candidates=115838759 unique=False
+target=97 queries=3 M=716539 candidates=1395648 unique=False
+target=97 queries=4 M=56606581 candidates=17667 unique=False
+target=97 queries=5 M=4132280413 candidates=243 unique=False
+target=97 queries=6 M=293391909323 candidates=4 unique=False
+target=97 queries=7 M=19657257924641 candidates=1 unique=True
+target=929576686875 queries=1 M=97 candidates=10309649486 unique=False
+target=929576686875 queries=2 M=8633 candidates=115838758 unique=False
+target=929576686875 queries=3 M=716539 candidates=1395647 unique=False
+target=929576686875 queries=4 M=56606581 candidates=17666 unique=False
+target=929576686875 queries=5 M=4132280413 candidates=242 unique=False
+target=929576686875 queries=6 M=293391909323 candidates=4 unique=False
+target=929576686875 queries=7 M=19657257924641 candidates=1 unique=True
+target=1000036000098 queries=1 M=97 candidates=10309649486 unique=False
+target=1000036000098 queries=2 M=8633 candidates=115838759 unique=False
+target=1000036000098 queries=3 M=716539 candidates=1395648 unique=False
+target=1000036000098 queries=4 M=56606581 candidates=17667 unique=False
+target=1000036000098 queries=5 M=4132280413 candidates=243 unique=False
+target=1000036000098 queries=6 M=293391909323 candidates=4 unique=False
+target=1000036000098 queries=7 M=19657257924641 candidates=1 unique=True
+six_query_candidate_count=4
+seventh_query=BLOCKED
+small_secret_residue=5
+NOTE: true target 5 equals residue; observer still has multiple candidates in [0,N).
+disabled_oracle={'status': 'DENIED', 'message': 'Secret-dependent oracle is unavailable'}
+M=N example: 1
+M<N but unique example: 1
+status=PASS; 35 measurements
+

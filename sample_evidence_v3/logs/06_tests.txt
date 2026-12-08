@@ -1,0 +1,34 @@
+
+test_count_against_enumeration (test_boundaries.Boundaries.test_count_against_enumeration) ... ok
+test_crt_against_enumeration (test_boundaries.Boundaries.test_crt_against_enumeration) ... ok
+test_equal_bound (test_boundaries.Boundaries.test_equal_bound) ... ok
+test_inconsistent_domain (test_boundaries.Boundaries.test_inconsistent_domain) ... ok
+test_smaller_product_ambiguous (test_boundaries.Boundaries.test_smaller_product_ambiguous) ... ok
+test_smaller_product_unique (test_boundaries.Boundaries.test_smaller_product_unique) ... ok
+test_exhaustive_official_domain_small_primes (test_challenge2.Challenge2Math.test_exhaustive_official_domain_small_primes) ... ok
+test_invalid_residue (test_challenge2.Challenge2Math.test_invalid_residue) ... ok
+test_large_integers (test_challenge2.Challenge2Math.test_large_integers) ... ok
+test_non_coprime_rejected (test_challenge2.Challenge2Math.test_non_coprime_rejected) ... ok
+test_old_range_misses_upper_endpoint (test_challenge2.Challenge2Math.test_old_range_misses_upper_endpoint) ... ok
+test_reverse_modulus_order (test_challenge2.Challenge2Math.test_reverse_modulus_order) ... ok
+test_zero_class_includes_upper_endpoint (test_challenge2.Challenge2Math.test_zero_class_includes_upper_endpoint) ... ok
+test_zero_class_starts_at_pq (test_challenge2.Challenge2Math.test_zero_class_starts_at_pq) ... ok
+test_fixture_one (test_challenge2.Challenge2OfficialIntegration.test_fixture_one) ... ok
+test_fixture_pq (test_challenge2.Challenge2OfficialIntegration.test_fixture_pq) ... ok
+test_fixture_upper_endpoint (test_challenge2.Challenge2OfficialIntegration.test_fixture_upper_endpoint) ... ok
+test_original_random_source (test_challenge2.Challenge2OfficialIntegration.test_original_random_source) ... ok
+test_challenge1_invalid_modulus (test_ctf.TestCTF.test_challenge1_invalid_modulus) ... ok
+test_challenge1_target_below_n (test_ctf.TestCTF.test_challenge1_target_below_n) ... ok
+test_challenge1_target_equals_n_edge_case (test_ctf.TestCTF.test_challenge1_target_equals_n_edge_case) ... ok
+test_crt_classic (test_ctf.TestCTF.test_crt_classic) ... ok
+test_crt_handles_large_secret (test_ctf.TestCTF.test_crt_handles_large_secret) ... ok
+test_crt_not_unique_when_product_below_range (test_ctf.TestCTF.test_crt_not_unique_when_product_below_range) ... ok
+test_crt_rejects_non_coprime (test_ctf.TestCTF.test_crt_rejects_non_coprime) ... ok
+test_defense_rejects_all_secret_oracle_queries (test_ctf.TestCTF.test_defense_rejects_all_secret_oracle_queries) ... ok
+test_oracle_modulus_rejection (test_ctf.TestCTF.test_oracle_modulus_rejection) ... ok
+test_oracle_query_limit (test_ctf.TestCTF.test_oracle_query_limit) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.748s
+
+OK
